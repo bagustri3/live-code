@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.7.0",
+    "@prisma/client": "^7.7.0",
+    "dotenv": "^17.4.1",
+    "prisma": "^7.7.0"
+  }
+}
